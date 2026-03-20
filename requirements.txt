@@ -1,0 +1,7 @@
+streamlit
+ollama
+faiss-cpu
+langchain-text-splitters
+numpy
+PyPDF2
+python-docx
