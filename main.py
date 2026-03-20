@@ -79,6 +79,12 @@ for msg in st.session_state.messages:
 # SIDEBAR - FILE UPLOAD AND CHAT HISTORY
 with st.sidebar:
 
+    # new chat button
+    if st.button("+ New Chat"):
+        st.session_state.session_id = datetime.now().strftime("%Y%m%d_%H%M%S")
+        st.session_state.messages = []
+        st.rerun()
+
     # file uploader
     st.header("Upload Documents")
     uploaded_file = st.file_uploader("Upload a .txt file", type=["txt", "pdf", "docx", "csv"])
